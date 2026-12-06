@@ -15,7 +15,10 @@ const Lesson12 = () => {
     const themeColors = ['#1DF2AB', '#A7FADE'];
 
     const pagination = {
-        next: null,
+        next: {
+            href: '/lesson/13',
+            text: 'Lesson 13'
+        },
         prev: {
             href: '/lesson/11',
             text: 'Lesson 11'
