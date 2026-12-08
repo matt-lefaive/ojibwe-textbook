@@ -19,7 +19,7 @@ const lesson13 = () => {
         { title: "Additional notes", href: "13#additional-notes" }
     ];
 
-    const themeColors = ['#EBC21E', '#F5E08C'];
+    const themeColors = ['orange', 'navajowhite'];
 
     const pagination = {
         next: {

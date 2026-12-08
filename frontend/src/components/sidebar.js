@@ -9,7 +9,7 @@ const Sidebar = ({ links, background }) => {
                     if (x.href) { // Regular Link
                         return (
                             <div style={{display: 'flex', marginBottom: '8px'}}>
-                                <div className='bullet' style={{marginLeft: `${x.nesting > 0 ?`calc(${8*x.nesting}px + 12px)`:`12px`}`}}>•</div>
+                                <div className='bullet' style={{marginLeft: `${x.nesting > 0 ?`calc(${8*x.nesting}px + 1em)`:`12px`}`}}>•</div>
                                 <div style={{marginLeft: '1em', marginBottom: '4px'}}>
                                     <a
                                         key={x.title}
