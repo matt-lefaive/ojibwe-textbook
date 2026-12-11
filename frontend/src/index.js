@@ -30,6 +30,7 @@ import Lesson11 from './lessons/lesson-11';
 import Lesson12 from './lessons/lesson-12';
 import Lesson13 from './lessons/lesson-13';
 import Lesson14 from './lessons/lesson-14';
+import Lesson15 from './lessons/lesson-15';
 
 //import ReactGA from 'react-ga';
 //ReactGA.initialize(process.env.REACT_APP_GA_TRACKING_ID);
@@ -118,6 +119,10 @@ const router = createBrowserRouter([
       {
         path: '14',
         element: <Lesson14 />
+      },
+      {
+        path: '15',
+        element: <Lesson15 />
       }
     ]
   },
