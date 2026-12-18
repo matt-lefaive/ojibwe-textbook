@@ -133,6 +133,27 @@ table.full-border > tr > th {
     border-bottom: 1px solid darkgray;
 }
 
+table.verb-slots {
+    width: fit-content;
+    border-collapse: collapse;
+}
+
+table.verb-slots > tr:nth-child(2) {
+    height: 4px !important;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+    line-height: 1.2 !important;
+}
+
+table.verb-slots > tr > td {
+    min-width: 4em;
+    text-align: center;
+    margin-right: 1em;
+}
+
+
+
+
 /* ----- Prev/Next Page Buttons ----- */
 .page-button-container {
     display: flex;
