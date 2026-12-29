@@ -150,7 +150,9 @@ table.verb-slots > tr > td {
     margin-right: 1em;
 }
 
-
+table.fixed {
+    table-layout: fixed;
+}
 
 
 /* ----- Prev/Next Page Buttons ----- */

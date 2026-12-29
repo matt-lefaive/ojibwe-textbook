@@ -42,7 +42,7 @@ const lesson16 = () => {
                         <h2 id='dialogue'>Dialogue</h2>
                         
                         <MultiPlayer 
-                            srcs={['/assets/audio/Dialogue_17.mp3', '/assets/audio/Dialogue_17_Slow.mp3']}
+                            srcs={['/assets/audio/Dialogue_18.mp3', '/assets/audio/Dialogue_18_Slow.mp3']}
                             titles={['Normal', 'Slow']}
                         />
  
