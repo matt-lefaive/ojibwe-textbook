@@ -127,6 +127,11 @@ const Home = () => {
                         url={`${HOME_URL}/lesson/19`}
                         image={<Apple />}    
                     />
+                    <LessonCard
+                        text='Lesson 20'
+                        url={`${HOME_URL}/lesson/20`}
+                        image={<Apple />}    
+                    />
                 </div>
                 <div className='button-container'>
                     <Link className='button' to='/downloadable-resources'>Downloadable Resources</Link>

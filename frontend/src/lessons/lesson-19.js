@@ -5,7 +5,7 @@ import Sidebar from '../components/sidebar';
 import PageButtons from '../components/page-buttons';
 import LessonCSS from '../components/lesson-css';
 
-const lesson16 = () => {
+const lesson19 = () => {
     const sidebarLinks = [
         { href: null, title: 'Lesson 19'},
         { href: '19#dialogue', title: 'Dialogue'},
@@ -40,7 +40,7 @@ const lesson16 = () => {
                 <div class='container lesson-container' style={{ padding: '1em 2em 1em 2em' }}>
                     <div class="row">
                         {<PageButtons prev={pagination.prev} next={pagination.next} />}
-                        <Title lesson='18' text='VTA part 3' />
+                        <Title lesson='19' text='VTA part 3' />
 
                         <h2 id='dialogue'>Dialogue</h2>
                         
@@ -488,4 +488,4 @@ const lesson16 = () => {
     );
 };
 
-export default lesson16;
+export default lesson19;
