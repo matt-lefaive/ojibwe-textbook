@@ -14,7 +14,7 @@ const lesson19 = () => {
             { href: '20#more-animacy-nuances', title: 'More animacy nuances', nesting: 1}
     ];
 
-    const themeColors = ['#EBC21E', '#F5E08C'];
+    const themeColors = ['#1DDCF5', '#9EEDF7'];
 
     const pagination = {
         next: {
